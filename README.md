@@ -1,2 +1,11 @@
-# igm-odontologia-buritama-3d3e3b
-Clínica de implante dentário em  — site oficial
+# IGM Odontologia - Buritama
+
+Site gerado com dados publicos do Google Maps. Layout: Clínica.
+
+## Estrutura
+
+- `index.html` — pagina do site
+- `vercel.json` — config de URLs limpas (sem `.html`)
+- `assets/` — fotos publicas do Google Maps usadas no site
+
+Qualquer commit na branch `main` dispara um novo deploy na Vercel.
